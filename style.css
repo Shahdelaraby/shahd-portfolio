@@ -1281,6 +1281,16 @@ img {
     .timeline {
         max-width: 100%;
     }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero::before,
+    .hero::after {
+        width: 300px;
+        height: 300px;
+    }
 }
 
 /* Small Tablets & Large Phones (max-width: 768px) */
@@ -1379,6 +1389,12 @@ img {
         height: 280px;
     }
 
+    .hero::before,
+    .hero::after {
+        width: 200px;
+        height: 200px;
+    }
+
     /* About */
     .about-text-full p {
         font-size: 0.95rem;
@@ -1431,10 +1447,12 @@ img {
     /* Projects */
     .projects-grid {
         grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
     }
 
     .project-image {
-        height: 170px;
+        height: 200px;
     }
 
     .project-info {
@@ -1443,6 +1461,11 @@ img {
 
     .project-features li {
         font-size: 0.82rem;
+    }
+
+    /* Overlay always visible on touch */
+    .project-overlay {
+        opacity: 0;
     }
 
     /* Contact */
@@ -1527,6 +1550,7 @@ img {
 
     .hero-code-block {
         max-width: 100%;
+        animation: none;
     }
 
     .code-content {
@@ -1539,6 +1563,11 @@ img {
         width: 40px;
         height: 40px;
         font-size: 1rem;
+    }
+
+    .hero::before,
+    .hero::after {
+        display: none;
     }
 
     /* About */
@@ -1619,8 +1648,12 @@ img {
     }
 
     /* Projects */
+    .projects-grid {
+        max-width: 100%;
+    }
+
     .project-image {
-        height: 150px;
+        height: 180px;
     }
 
     .project-placeholder i {
@@ -1640,9 +1673,12 @@ img {
         padding: 4px 10px;
     }
 
-    .project-link {
-        font-size: 0.8rem;
-        padding: 7px 14px;
+    .project-overlay i {
+        font-size: 2rem;
+    }
+
+    .project-overlay span {
+        font-size: 0.9rem;
     }
 
     /* Contact */
@@ -1713,5 +1749,30 @@ img {
 
     .nav-menu {
         width: 85%;
+    }
+
+    .project-image {
+        height: 150px;
+    }
+
+    .contact-socials {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Touch devices - show overlay on tap */
+@media (hover: none) {
+    .project-overlay {
+        opacity: 0.85;
+        background: rgba(95, 75, 139, 0.7);
+    }
+
+    .project-overlay i {
+        font-size: 2rem;
+    }
+
+    .project-overlay span {
+        font-size: 0.85rem;
     }
 }
