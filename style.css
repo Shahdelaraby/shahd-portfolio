@@ -252,6 +252,26 @@ img {
     align-items: center;
 }
 
+.hero-available {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(143, 133, 216, 0.1);
+    border: 1px solid rgba(143, 133, 216, 0.25);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    color: #c9b8f0;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero-available i {
+    font-size: 0.5rem;
+    color: #22c55e;
+    animation: pulse 2s ease-in-out infinite;
+}
+
 .hero-greeting {
     font-size: 1.1rem;
     color: var(--accent-primary);
