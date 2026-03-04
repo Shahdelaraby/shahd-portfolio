@@ -146,6 +146,16 @@ contactForm.addEventListener('submit', (e) => {
     });
 });
 
+// ========== SKILLS TABS ==========
+document.querySelectorAll('.skill-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+        document.querySelectorAll('.skill-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.skills-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+    });
+});
+
 // ========== TYPING EFFECT FOR HERO (optional enhancement) ==========
 const roles = ['Full Stack Developer', 'Laravel Developer', 'PHP Developer', 'Backend Engineer'];
 let roleIndex = 0;
